@@ -108,7 +108,7 @@ public class AccessoireController {
     		@RequestParam(name = "page", defaultValue = "0") int page,
             @RequestParam(name = "size", defaultValue = "3") int size) {
         // Retrieve the Accessoire using the provided ID
-        Accessoire accessoire = accessoireService.getAccessoire(id);
+        AccessoireDTO accessoire = accessoireService.getAccessoire(id);
         
         // Retrieve all available Marque objects
         List<Marque> mar = accessoireService.getAllMarques(); 
@@ -125,14 +125,14 @@ public class AccessoireController {
 
     
 
-    @RequestMapping("/updateAccessoire")
+    /*@RequestMapping("/updateAccessoire")
     public String updateAccessoire(@ModelAttribute("accessoire") Accessoire accessoire,
                                    @RequestParam("date") String date,
                                    ModelMap modelMap) throws ParseException {
 
         SimpleDateFormat dateformat = new SimpleDateFormat("yyyy-MM-dd");
         Date dateSortie = dateformat.parse(date);
-        accessoire.setDateSortieAcess(dateSortie);
+        accessoire.setDateSortieAccess(dateSortie);
 
         accessoireService.updateAccessoire(accessoire);
 
@@ -140,4 +140,4 @@ public class AccessoireController {
         modelMap.addAttribute("accessoires", access);
 
         return "liste";
-    }}
+    }*/ }

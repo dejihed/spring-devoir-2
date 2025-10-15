@@ -12,6 +12,7 @@ import org.springframework.data.rest.core.config.RepositoryRestConfiguration;
 import org.springframework.security.crypto.password.PasswordEncoder;
 
 import com.jihed.accessoires.entities.Accessoire;
+import com.jihed.accessoires.entities.Marque;
 import com.jihed.accessoires.entities.Role;
 import com.jihed.accessoires.entities.User;
 import com.jihed.accessoires.service.AccessoireService;
@@ -61,7 +62,7 @@ public class AccessoiresApplication implements CommandLineRunner{
 
 	@Override
 	public void run(String... args) throws Exception {
-		 
+		repositoryRestConfiguration.exposeIdsFor(Accessoire.class,Marque.class);
 	       //System.out.println("Password Encoded BCRYPT :******************** "); 
 	    //   System.out.println(passwordEncoder.encode("123")); 
 		//accessoireService.saveAccessoire(new Accessoire("tapis","jaune",50.0,new Date()));

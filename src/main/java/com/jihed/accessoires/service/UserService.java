@@ -1,5 +1,7 @@
 package com.jihed.accessoires.service;
 
+import java.util.Optional;
+
 import com.jihed.accessoires.entities.Role;
 import com.jihed.accessoires.entities.User;
 
@@ -15,5 +17,8 @@ public interface UserService {
 	Role addRole(Role role);
 
 	User addRoleToUser(String username, String rolename);
+	
+
+
 
 }
